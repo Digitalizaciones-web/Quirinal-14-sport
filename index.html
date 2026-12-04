@@ -39,7 +39,7 @@
 </header>
 
 <main id="top">
-  <!-- PORTADA CON GIF ADAPTADO A ESCRITORIO Y MÓVIL -->
+  <!-- PORTADA -->
   <section class="hero" data-ambient-x="15%" data-ambient-y="10%">
     <div class="hero-bg-media" aria-hidden="true">
       <img src="img/giphy.gif" alt="">
@@ -178,7 +178,7 @@
     </div>
   </section>
 
-  <!-- DEPORTES Y CLASES -->
+  <!-- DEPORTES Y CLASES: ESCAPARATE DINÁMICO + TARJETAS -->
   <section id="deportes" class="section" data-ambient-x="78%" data-ambient-y="24%">
     <div class="wrap reveal">
       <div class="section-head">
@@ -186,13 +186,24 @@
           <span class="eyebrow"><i></i>Disciplinas</span>
           <h2>Deportes y clases</h2>
         </div>
-        <p class="section-sub">Modalidades y sesiones activas en el centro con espacio preparado para fotos de cada actividad.</p>
+        <p class="section-sub">Selecciona una actividad para cambiar el escaparate destacado o explora todas las modalidades del club.</p>
       </div>
+
+      <div class="activity-tabs" role="tablist" aria-label="Seleccionar actividad">
+        <button class="activity-tab is-active" data-act="gap" type="button">GAP</button>
+        <button class="activity-tab" data-act="karate" type="button">Karate</button>
+        <button class="activity-tab" data-act="muaythai" type="button">Muay Thai</button>
+        <button class="activity-tab" data-act="spinning" type="button">Spinning / Ciclo</button>
+        <button class="activity-tab" data-act="tonificacion" type="button">Step / Tonificación</button>
+        <button class="activity-tab" data-act="pilateszumba" type="button">Pilates y Zumba</button>
+      </div>
+
+      <div id="activity-spotlight-box" aria-live="polite"></div>
 
       <div class="sports-grid">
         <article class="sport-card">
           <figure class="sport-media" data-lb-src="img/GAP.PNG">
-            <img src="img/GAP.PNG" alt="G.A.P. Glúteos, Abdominales y Piernas">
+            <img class="img-gap" src="img/GAP.PNG" alt="G.A.P. Glúteos, Abdominales y Piernas">
           </figure>
           <div class="sport-body">
             <span class="sport-kicker">Tren inferior y core</span>
@@ -203,7 +214,7 @@
 
         <article class="sport-card">
           <figure class="sport-media" data-lb-src="img/deporteKarate.jpg">
-            <img src="img/deporteKarate.jpg" alt="Clase de Karate">
+            <img class="img-photo" src="img/deporteKarate.jpg" alt="Clase de Karate">
           </figure>
           <div class="sport-body">
             <span class="sport-kicker">Arte marcial</span>
@@ -214,7 +225,7 @@
 
         <article class="sport-card">
           <figure class="sport-media" data-lb-src="img/deporteMuayThai.jpg">
-            <img src="img/deporteMuayThai.jpg" alt="Clase de Muay Thai">
+            <img class="img-photo" src="img/deporteMuayThai.jpg" alt="Clase de Muay Thai">
           </figure>
           <div class="sport-body">
             <span class="sport-kicker">Deporte de contacto</span>
@@ -225,7 +236,7 @@
 
         <article class="sport-card">
           <figure class="sport-media" data-lb-src="img/deporteSpinning.jpg">
-            <img src="img/deporteSpinning.jpg" alt="Sesiones de Ciclo Indoor y Spinning">
+            <img class="img-photo" src="img/deporteSpinning.jpg" alt="Sesiones de Ciclo Indoor y Spinning">
           </figure>
           <div class="sport-body">
             <span class="sport-kicker">Cardio en grupo</span>
@@ -236,7 +247,7 @@
 
         <article class="sport-card">
           <figure class="sport-media" data-lb-src="img/deporteTonificacion.jpg">
-            <img src="img/deporteTonificacion.jpg" alt="Clases de Step y Tonificación">
+            <img class="img-photo" src="img/deporteTonificacion.jpg" alt="Clases de Step y Tonificación">
           </figure>
           <div class="sport-body">
             <span class="sport-kicker">Fuerza funcional</span>
@@ -247,7 +258,7 @@
 
         <article class="sport-card">
           <figure class="sport-media" data-lb-src="img/deportePilatesZumba.jpg">
-            <img src="img/deportePilatesZumba.jpg" alt="Clases de Pilates y Zumba">
+            <img class="img-photo" src="img/deportePilatesZumba.jpg" alt="Clases de Pilates y Zumba">
           </figure>
           <div class="sport-body">
             <span class="sport-kicker">Movilidad y ritmo</span>
@@ -282,7 +293,7 @@
     </div>
   </section>
 
-  <!-- IMÁGENES: SIN TEXTOS ENCIMA + EXPANDIBLE A MÁS GALERÍA -->
+  <!-- IMÁGENES -->
   <section id="imagenes" class="section" data-ambient-x="80%" data-ambient-y="28%">
     <div class="wrap reveal">
       <div class="section-head">
@@ -340,7 +351,7 @@
     </div>
   </section>
 
-  <!-- CONTACTO Y UBICACIÓN -->
+  <!-- CONTACTO -->
   <section id="contacto" class="section section-alt" data-ambient-x="30%" data-ambient-y="22%">
     <div class="wrap contact-layout reveal">
       <div class="contact-panel">
@@ -444,7 +455,7 @@
     if (window.innerWidth > 900) closeMenu();
   });
 
-  // Dinámica al cambiar de sección: entrada suave, fondo reactivo y enlace activo
+  // Entrada dinámica y fondo reactivo por sección
   const revealEls = document.querySelectorAll('.reveal');
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
@@ -477,6 +488,102 @@
   }, { threshold: 0.35 });
 
   sections.forEach(sec => sectionObserver.observe(sec));
+
+  // Escaparate interactivo de deportes y clases
+  const activitiesInfo = {
+    gap: {
+      kicker: 'Tren inferior y core',
+      title: 'G.A.P. · Glúteos, Abdominales y Piernas',
+      desc: 'Sesiones centradas en fortalecer y tonificar glúteos, abdomen y piernas con ejercicios controlados y progresivos para todos los niveles.',
+      img: 'img/GAP.PNG',
+      alt: 'G.A.P. Glúteos, Abdominales y Piernas',
+      fitClass: 'is-fit-contain',
+      chips: ['Lunes · Miércoles · Viernes', '08:00 h', 'Fuerza y tonificación']
+    },
+    karate: {
+      kicker: 'Arte marcial',
+      title: 'Karate',
+      desc: 'Entrenamiento de técnica, equilibrio, reflejos, disciplina y condición física en un ambiente cercano y guiado.',
+      img: 'img/deporteKarate.jpg',
+      alt: 'Clase de Karate',
+      fitClass: 'is-fit-cover',
+      chips: ['Martes y Jueves', '17:45 h', 'Técnica y disciplina']
+    },
+    muaythai: {
+      kicker: 'Deporte de contacto',
+      title: 'Muay Thai',
+      desc: 'Trabajo de combinaciones, desplazamientos, resistencia cardiovascular y potencia adaptada al nivel de cada asistente.',
+      img: 'img/deporteMuayThai.jpg',
+      alt: 'Clase de Muay Thai',
+      fitClass: 'is-fit-cover',
+      chips: ['Martes y Jueves', '16:00 h', 'Cardio y golpeo']
+    },
+    spinning: {
+      kicker: 'Cardio en grupo',
+      title: 'Spinning / Ciclo Indoor',
+      desc: 'Sesiones en bicicleta estática con cambios de ritmo, resistencia y música para entrenar fondo físico con energía.',
+      img: 'img/deporteSpinning.jpg',
+      alt: 'Spinning y Ciclo Indoor',
+      fitClass: 'is-fit-cover',
+      chips: ['Lunes a Viernes', 'Mañana y tarde', 'Resistencia aeróbica']
+    },
+    tonificacion: {
+      kicker: 'Fuerza funcional',
+      title: 'Step / Tonificación',
+      desc: 'Clases dinámicas para activar toda la musculatura, mejorar la coordinación y mantener un ritmo constante de trabajo.',
+      img: 'img/deporteTonificacion.jpg',
+      alt: 'Step y Tonificación',
+      fitClass: 'is-fit-cover',
+      chips: ['Lunes a Viernes', 'Franja de tarde', 'Cuerpo completo']
+    },
+    pilateszumba: {
+      kicker: 'Movilidad y ritmo',
+      title: 'Pilates y Zumba',
+      desc: 'Combina el control postural, la movilidad y el core de Pilates con la energía y el movimiento de Zumba.',
+      img: 'img/deportePilatesZumba.jpg',
+      alt: 'Pilates y Zumba',
+      fitClass: 'is-fit-cover',
+      chips: ['Lunes · Miércoles · Viernes', '11:00 h y tardes', 'Movilidad y ritmo']
+    }
+  };
+
+  const spotlightBox = document.getElementById('activity-spotlight-box');
+  const activityTabs = document.querySelectorAll('.activity-tab');
+
+  function renderActivitySpotlight(key) {
+    const item = activitiesInfo[key] || activitiesInfo.gap;
+    spotlightBox.innerHTML = `
+      <div class="activity-spotlight">
+        <figure class="spotlight-media" data-lb-src="${item.img}">
+          <img class="${item.fitClass}" src="${item.img}" alt="${item.alt}">
+        </figure>
+        <div class="spotlight-content">
+          <span class="sport-kicker">${item.kicker}</span>
+          <h3>${item.title}</h3>
+          <p>${item.desc}</p>
+          <div class="spotlight-meta">
+            ${item.chips.map(ch => `<span class="spotlight-chip">${ch}</span>`).join('')}
+          </div>
+        </div>
+      </div>
+    `;
+    const spImg = spotlightBox.querySelector('.spotlight-media img');
+    if (spImg) {
+      spImg.addEventListener('error', () => {
+        spImg.style.display = 'none';
+      });
+    }
+  }
+
+  activityTabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      const act = tab.dataset.act;
+      activityTabs.forEach(t => t.classList.toggle('is-active', t.dataset.act === act));
+      renderActivitySpotlight(act);
+    });
+  });
+
+  renderActivitySpotlight('gap');
 
   // Horario protagonista por día seleccionado
   const scheduleData = {

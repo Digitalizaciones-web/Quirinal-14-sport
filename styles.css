@@ -180,7 +180,7 @@ a {
 .main-nav {
   display: flex;
   align-items: center;
-  gap: 26px;
+  gap: 24px;
   margin-left: auto;
 }
 
@@ -271,24 +271,42 @@ a {
   transform: translateY(-7px) rotate(-45deg);
 }
 
-/* PORTADA PRINCIPAL CON FONDO GIF (img/giphy.gif) */
+/* PORTADA PRINCIPAL CON GIF CONTROLADO PARA ESCRITORIO Y MÓVIL */
 .hero {
   position: relative;
   overflow: hidden;
   padding: 76px 0 84px;
   background-color: #090E16;
-  background-image:
-    linear-gradient(120deg, rgba(9, 14, 22, 0.88) 0%, rgba(15, 23, 42, 0.76) 55%, rgba(30, 58, 138, 0.72) 100%),
-    url('img/giphy.gif');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
   color: #F8FAFC;
 }
 
-.hero-top {
+.hero-bg-media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.hero-bg-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.hero-bg-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(9, 14, 22, 0.88) 0%, rgba(15, 23, 42, 0.74) 55%, rgba(30, 58, 138, 0.70) 100%);
+}
+
+.hero .wrap {
   position: relative;
   z-index: 2;
+}
+
+.hero-top {
   display: grid;
   grid-template-columns: 1.25fr 0.75fr;
   gap: 36px;
@@ -330,7 +348,7 @@ a {
 }
 
 .hero-copy h1 {
-  font-size: clamp(44px, 6.5vw, 78px);
+  font-size: clamp(42px, 6.2vw, 76px);
   margin-bottom: 20px;
   color: #FFFFFF;
   text-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
@@ -395,8 +413,6 @@ a {
 
 /* BANDA INFERIOR DE PORTADA */
 .hero-metrics {
-  position: relative;
-  z-index: 2;
   margin-top: 44px;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -467,6 +483,94 @@ a {
   max-width: 44ch;
   color: var(--muted);
   font-size: 15px;
+}
+
+/* SOBRE NOSOTROS */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 32px;
+  align-items: stretch;
+}
+
+.about-story {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--blue);
+  border-radius: 18px;
+  padding: 34px;
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.about-story h3 {
+  font-size: clamp(24px, 3vw, 32px);
+  line-height: 1.15;
+}
+
+.about-story p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15.5px;
+  line-height: 1.7;
+}
+
+.about-quote {
+  padding: 16px 20px;
+  border-radius: 12px;
+  background: var(--gold-soft);
+  border: 1px solid color-mix(in srgb, var(--gold) 45%, transparent);
+  font-weight: 700;
+  font-size: 14.5px;
+  color: var(--ink);
+}
+
+.about-pillars {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.pillar-card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--gold);
+  border-radius: 15px;
+  padding: 22px;
+  box-shadow: var(--shadow);
+  transition: transform .22s ease, border-top-color .22s ease;
+}
+
+.pillar-card:hover {
+  transform: translateY(-4px);
+  border-top-color: var(--blue-2);
+}
+
+.pillar-num {
+  display: inline-block;
+  font-family: 'Syne', sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .08em;
+  color: var(--blue-2);
+  margin-bottom: 8px;
+}
+
+.pillar-card h4 {
+  font-family: 'Syne', sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+  margin: 0 0 8px;
+}
+
+.pillar-card p {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--muted);
+  line-height: 1.55;
 }
 
 /* ZONAS */
@@ -587,119 +691,150 @@ a {
   color: var(--muted);
 }
 
-/* CLASES DIRIGIDAS: COMPACTO EN MÓVIL, CUADRANTE LIMPIO EN ESCRITORIO */
+/* HORARIO INTERACTIVO POR DÍA SELECCIONADO (PROTAGONISTA Y VISUAL) */
 .day-filter-bar {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
-  margin-bottom: 20px;
+  gap: 10px;
+  margin-bottom: 24px;
 }
 
 .day-pill {
-  padding: 9px 16px;
-  border-radius: 9px;
+  padding: 12px 22px;
+  border-radius: 12px;
   border: 1px solid var(--line);
   background: var(--panel);
   color: var(--ink);
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  font-weight: 700;
-  font-size: 13px;
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 14px;
+  letter-spacing: .02em;
   cursor: pointer;
   box-shadow: var(--shadow);
-  transition: all .16s ease;
+  transition: transform .18s ease, background-color .18s ease, color .18s ease, border-color .18s ease;
 }
 
 .day-pill:hover {
   border-color: var(--blue-2);
+  transform: translateY(-2px);
 }
 
 .day-pill.is-selected {
   background: var(--blue);
   color: #FFFFFF;
   border-color: var(--blue);
+  box-shadow: 0 10px 24px rgba(30, 58, 138, 0.28);
 }
 
-.week-grid {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 14px;
-  align-items: start;
-}
-
-.day-col {
+.day-showcase {
   background: var(--panel);
   border: 1px solid var(--line);
-  border-radius: 14px;
+  border-radius: 20px;
   overflow: hidden;
-  box-shadow: var(--shadow);
-  transition: transform .22s ease, border-color .22s ease, box-shadow .22s ease;
-}
-
-.day-col.is-highlighted {
-  border-color: var(--blue-2);
-  border-width: 2px;
   box-shadow: var(--shadow-lg);
-  transform: translateY(-3px);
+  animation: dayFadeIn .28s cubic-bezier(.22, 1, .36, 1);
 }
 
-.day-col-head {
-  padding: 12px 14px;
-  background: var(--tint);
-  border-bottom: 1px solid var(--line);
+@keyframes dayFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.day-showcase-banner {
+  padding: 26px 30px;
+  background: linear-gradient(125deg, #1E3A8A 0%, #0F172A 100%);
+  color: #FFFFFF;
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
+  gap: 16px;
+  border-bottom: 3px solid var(--gold);
 }
 
-.day-col.is-highlighted .day-col-head {
-  background: var(--blue);
+.day-showcase-title small {
+  display: block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 4px;
+}
+
+.day-showcase-title h3 {
+  font-size: clamp(28px, 4vw, 42px);
   color: #FFFFFF;
 }
 
-.day-col-head h3 {
-  font-size: 16px;
-  font-weight: 800;
-}
-
-.day-col-head span {
-  font-size: 11px;
+.day-showcase-badge {
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  font-size: 13px;
   font-weight: 700;
-  opacity: .82;
+  color: #F8FAFC;
 }
 
-.day-sessions {
-  padding: 10px;
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
+.day-showcase-grid {
+  padding: 24px 30px 30px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
 }
 
-.session-item {
+.slot-card {
   background: var(--bg);
   border: 1px solid var(--line);
-  border-left: 3px solid var(--gold);
-  border-radius: 7px;
-  padding: 8px 10px;
+  border-left: 4px solid var(--gold);
+  border-radius: 12px;
+  padding: 16px 18px;
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  gap: 10px;
+  justify-content: space-between;
+  gap: 14px;
+  transition: transform .18s ease, border-color .18s ease;
 }
 
-.session-item .hora {
-  font-size: 12px;
+.slot-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--blue-2);
+}
+
+.slot-time {
+  font-family: 'Syne', sans-serif;
+  font-size: 18px;
   font-weight: 800;
   color: var(--blue-2);
   flex-shrink: 0;
 }
 
-.session-item .actividad {
-  font-size: 12px;
-  font-weight: 700;
-  line-height: 1.25;
-  color: var(--ink);
+.slot-info {
   text-align: right;
+}
+
+.slot-name {
+  display: block;
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--ink);
+  line-height: 1.25;
+}
+
+.slot-tag {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--muted);
+  margin-top: 2px;
 }
 
 /* SECCIÓN IMÁGENES (SIN TEXTOS SOBRE FOTOS + AMPLIABLE A MÁS GALERÍA) */
@@ -1080,17 +1215,15 @@ a {
   }
 
   .hero-top,
+  .about-grid,
   .contact-layout {
     grid-template-columns: 1fr;
   }
 
   .hero-metrics,
   .zones-grid,
-  .sports-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .week-grid {
+  .sports-grid,
+  .day-showcase-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -1104,7 +1237,7 @@ a {
   }
 }
 
-/* MEDIA QUERY MÓVIL (<= 600px): SOLO EL DÍA ELEGIDO, COMPACTO */
+/* MEDIA QUERY MÓVIL (<= 600px): GIF ENCAJADO SIN RECORTES + HORARIO COMPACTO */
 @media (max-width: 600px) {
   .wrap {
     padding: 0 16px;
@@ -1118,6 +1251,54 @@ a {
     padding: 14px 16px;
   }
 
+  /* GIF proporcionado arriba en móvil para que se vea completo sin recortes */
+  .hero {
+    padding: 0 0 42px;
+  }
+
+  .hero-bg-media {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+  }
+
+  .hero-bg-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .hero-bg-overlay {
+    background: linear-gradient(180deg, rgba(9, 14, 22, 0.22) 0%, rgba(9, 14, 22, 0.94) 100%);
+  }
+
+  .hero .wrap {
+    margin-top: -28px;
+  }
+
+  .hero-copy h1 {
+    font-size: 34px;
+  }
+
+  .hero-copy p {
+    font-size: 15px;
+  }
+
+  .hero-card {
+    padding: 20px;
+  }
+
+  .about-story {
+    padding: 22px;
+  }
+
+  .about-pillars {
+    grid-template-columns: 1fr;
+  }
+
   .day-filter-bar {
     gap: 6px;
     margin-bottom: 14px;
@@ -1125,44 +1306,27 @@ a {
 
   .day-pill {
     flex: 1 1 auto;
-    padding: 8px 10px;
+    padding: 9px 10px;
     font-size: 12px;
     text-align: center;
   }
 
-  .week-grid {
-    display: block;
+  .day-showcase-banner {
+    padding: 18px 20px;
   }
 
-  .day-col {
-    display: none;
-    transform: none !important;
-    border-radius: 12px;
+  .day-showcase-grid {
+    grid-template-columns: 1fr;
+    padding: 16px;
+    gap: 10px;
   }
 
-  .day-col.is-highlighted {
-    display: block;
-    border-width: 1px;
-    border-color: var(--line);
+  .slot-card {
+    padding: 12px 14px;
   }
 
-  .day-col-head {
-    padding: 10px 14px;
-  }
-
-  .day-sessions {
-    padding: 8px;
-    gap: 5px;
-  }
-
-  .session-item {
-    padding: 7px 10px;
-    border-radius: 6px;
-  }
-
-  .session-item .hora,
-  .session-item .actividad {
-    font-size: 12px;
+  .slot-time {
+    font-size: 16px;
   }
 
   .hero-metrics,

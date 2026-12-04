@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Quirinal 14 Sport · Avilés</title>
-  <meta name="description" content="Quirinal 14 Sport en Calle del Quirinal 14, Avilés. Acceso por reconocimiento facial de 06:00 a 01:00 h, deportes, clases dirigidas y musculación.">
+  <meta name="description" content="Quirinal 14 Sport en Calle del Quirinal 14, Avilés. Gimnasio de barrio moderno con acceso por reconocimiento facial de 06:00 a 01:00 h, monitores cualificados, deportes y clases dirigidas.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
@@ -19,9 +19,10 @@
     </a>
 
     <nav id="main-nav" class="main-nav" aria-label="Navegación principal">
+      <a href="#nosotros">Sobre nosotros</a>
       <a href="#zonas">Zonas</a>
       <a href="#deportes">Deportes y clases</a>
-      <a href="#clases">Horario semanal</a>
+      <a href="#clases">Horario</a>
       <a href="#imagenes">Imágenes</a>
       <a href="#contacto">Contacto</a>
     </nav>
@@ -38,8 +39,13 @@
 </header>
 
 <main id="top">
-  <!-- PORTADA CON FONDO GIF (img/giphy.gif) -->
+  <!-- PORTADA CON GIF ADAPTADO A ESCRITORIO Y MÓVIL -->
   <section class="hero" data-ambient-x="15%" data-ambient-y="10%">
+    <div class="hero-bg-media" aria-hidden="true">
+      <img src="img/giphy.gif" alt="">
+      <div class="hero-bg-overlay"></div>
+    </div>
+
     <div class="wrap">
       <div class="hero-top">
         <div class="hero-copy">
@@ -87,8 +93,57 @@
     </div>
   </section>
 
+  <!-- SOBRE NOSOTROS -->
+  <section id="nosotros" class="section" data-ambient-x="72%" data-ambient-y="14%">
+    <div class="wrap reveal">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow"><i></i>Nuestra filosofía</span>
+          <h2>Sobre nosotros</h2>
+        </div>
+        <p class="section-sub">La cercanía de un gimnasio de barrio de toda la vida con instalaciones modernas y tecnología actual en el corazón de Avilés.</p>
+      </div>
+
+      <div class="about-grid">
+        <article class="about-story">
+          <div>
+            <h3>Un club cercano, moderno y pensado para entrenar a gusto</h3>
+            <p style="margin-top: 14px;">En <strong>Quirinal 14 Sport</strong> creemos que entrenar bien empieza por sentirse cómodo desde el primer día. Combinamos el trato cercano y el buen ambiente de un gimnasio de barrio con equipamiento actualizado y un sistema inteligente de <strong>acceso por reconocimiento facial (Face ID)</strong> operativo todos los días de <strong>06:00 a 01:00 h</strong>.</p>
+            <p style="margin-top: 12px;">Tanto si vienes a mejorar tu fuerza en sala, desconectar en ciclo indoor o aprender técnicas de Karate y Muay Thai, cuentas con el respaldo de monitores implicados que te acompañan en tu progreso real.</p>
+          </div>
+          <div class="about-quote">
+            Trato directo, cero masificaciones impersonales y libertad total de horario para que entrenes a tu ritmo en Avilés.
+          </div>
+        </article>
+
+        <div class="about-pillars">
+          <article class="pillar-card">
+            <span class="pillar-num">01 · COMUNIDAD</span>
+            <h4>Gimnasio de barrio</h4>
+            <p>Cercanía, respeto y compañerismo en sala donde cada socio tiene su espacio y seguimiento.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-num">02 · TECNOLOGÍA</span>
+            <h4>Acceso Face ID</h4>
+            <p>Entrada ágil sin llaves ni tarjetas mediante reconocimiento facial de 06:00 a 01:00 h.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-num">03 · EQUIPO</span>
+            <h4>Buenos monitores</h4>
+            <p>Profesionales atentos a la técnica, la seguridad y la evolución de cada persona.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-num">04 · AMBIENTE</span>
+            <h4>Instalaciones modernas</h4>
+            <p>Espacios cuidados, zonas bien diferenciadas y energía positiva en cada sesión.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ZONAS -->
-  <section id="zonas" class="section section-alt" data-ambient-x="78%" data-ambient-y="16%">
+  <section id="zonas" class="section section-alt" data-ambient-x="24%" data-ambient-y="20%">
     <div class="wrap reveal">
       <div class="section-head">
         <div>
@@ -124,7 +179,7 @@
   </section>
 
   <!-- DEPORTES Y CLASES -->
-  <section id="deportes" class="section" data-ambient-x="25%" data-ambient-y="24%">
+  <section id="deportes" class="section" data-ambient-x="78%" data-ambient-y="24%">
     <div class="wrap reveal">
       <div class="section-head">
         <div>
@@ -204,18 +259,18 @@
     </div>
   </section>
 
-  <!-- HORARIO SEMANAL -->
-  <section id="clases" class="section section-alt" data-ambient-x="82%" data-ambient-y="20%">
+  <!-- HORARIO SEMANAL VISUAL POR DÍA -->
+  <section id="clases" class="section section-alt" data-ambient-x="20%" data-ambient-y="20%">
     <div class="wrap reveal">
       <div class="section-head">
         <div>
           <span class="eyebrow"><i></i>Programación semanal</span>
           <h2>Horario de clases</h2>
         </div>
-        <p class="section-sub">Selecciona un día para destacarlo o consultarlo en formato compacto.</p>
+        <p class="section-sub">Pulsa un día de la semana para ver en grande todas sus sesiones y horarios.</p>
       </div>
 
-      <div class="day-filter-bar" role="group" aria-label="Destacar día de la semana">
+      <div class="day-filter-bar" role="group" aria-label="Elegir día de la semana">
         <button class="day-pill is-selected" data-day="lunes" type="button">Lunes</button>
         <button class="day-pill" data-day="martes" type="button">Martes</button>
         <button class="day-pill" data-day="miercoles" type="button">Miércoles</button>
@@ -223,12 +278,12 @@
         <button class="day-pill" data-day="viernes" type="button">Viernes</button>
       </div>
 
-      <div id="week-grid" class="week-grid"></div>
+      <div id="day-showcase-container" aria-live="polite"></div>
     </div>
   </section>
 
   <!-- IMÁGENES: SIN TEXTOS ENCIMA + EXPANDIBLE A MÁS GALERÍA -->
-  <section id="imagenes" class="section" data-ambient-x="20%" data-ambient-y="28%">
+  <section id="imagenes" class="section" data-ambient-x="80%" data-ambient-y="28%">
     <div class="wrap reveal">
       <div class="section-head">
         <div>
@@ -286,7 +341,7 @@
   </section>
 
   <!-- CONTACTO Y UBICACIÓN -->
-  <section id="contacto" class="section section-alt" data-ambient-x="75%" data-ambient-y="22%">
+  <section id="contacto" class="section section-alt" data-ambient-x="30%" data-ambient-y="22%">
     <div class="wrap contact-layout reveal">
       <div class="contact-panel">
         <span class="eyebrow"><i></i>Avilés · Asturias</span>
@@ -423,113 +478,117 @@
 
   sections.forEach(sec => sectionObserver.observe(sec));
 
-  // Cuadrante semanal visible + resaltado de día sin cambiar de sección
-  const scheduleData = [
-    {
-      key: 'lunes',
+  // Horario protagonista por día seleccionado
+  const scheduleData = {
+    lunes: {
       label: 'Lunes',
+      subtitle: 'Inicio de semana · Mañana y tarde',
       items: [
-        ['08:00', 'GAP'],
-        ['10:00', 'Spinning'],
-        ['11:00', 'Zumba'],
-        ['16:00', 'Pilates'],
-        ['17:00', 'Pilates'],
-        ['18:00', 'Step / Tonificación'],
-        ['19:00', 'Spinning · Step / Tonificación'],
-        ['20:00', 'Step / Tonificación'],
-        ['21:00', 'Step / Tonificación']
+        ['08:00', 'GAP', 'Tren inferior y core'],
+        ['10:00', 'Spinning', 'Ciclo indoor'],
+        ['11:00', 'Zumba', 'Ritmo y cardio'],
+        ['16:00', 'Pilates', 'Control y movilidad'],
+        ['17:00', 'Pilates', 'Control y movilidad'],
+        ['18:00', 'Step / Tonificación', 'Fuerza y resistencia'],
+        ['19:00', 'Spinning · Step / Tonificación', 'Doble sesión simultánea'],
+        ['20:00', 'Step / Tonificación', 'Fuerza y resistencia'],
+        ['21:00', 'Step / Tonificación', 'Última sesión del día']
       ]
     },
-    {
-      key: 'martes',
+    martes: {
       label: 'Martes',
+      subtitle: 'Artes marciales, ciclo y tonificación',
       items: [
-        ['10:00', 'Spinning'],
-        ['16:00', 'Muay Thai'],
-        ['17:45', 'Karate'],
-        ['19:00', 'Spinning'],
-        ['20:00', 'Spinning · Step / Tonificación'],
-        ['21:00', 'Step / Tonificación']
+        ['10:00', 'Spinning', 'Ciclo indoor'],
+        ['16:00', 'Muay Thai', 'Arte marcial y golpeo'],
+        ['17:45', 'Karate', 'Técnica y disciplina'],
+        ['19:00', 'Spinning', 'Ciclo indoor'],
+        ['20:00', 'Spinning · Step / Tonificación', 'Doble sesión simultánea'],
+        ['21:00', 'Step / Tonificación', 'Última sesión del día']
       ]
     },
-    {
-      key: 'miercoles',
+    miercoles: {
       label: 'Miércoles',
+      subtitle: 'Ecuador de semana · Programa completo',
       items: [
-        ['08:00', 'GAP'],
-        ['10:00', 'Spinning'],
-        ['11:00', 'Zumba'],
-        ['16:00', 'Pilates'],
-        ['17:00', 'Pilates'],
-        ['18:00', 'Step / Tonificación'],
-        ['19:00', 'Spinning · Step / Tonificación'],
-        ['20:00', 'Step / Tonificación'],
-        ['21:00', 'Step / Tonificación']
+        ['08:00', 'GAP', 'Tren inferior y core'],
+        ['10:00', 'Spinning', 'Ciclo indoor'],
+        ['11:00', 'Zumba', 'Ritmo y cardio'],
+        ['16:00', 'Pilates', 'Control y movilidad'],
+        ['17:00', 'Pilates', 'Control y movilidad'],
+        ['18:00', 'Step / Tonificación', 'Fuerza y resistencia'],
+        ['19:00', 'Spinning · Step / Tonificación', 'Doble sesión simultánea'],
+        ['20:00', 'Step / Tonificación', 'Fuerza y resistencia'],
+        ['21:00', 'Step / Tonificación', 'Última sesión del día']
       ]
     },
-    {
-      key: 'jueves',
+    jueves: {
       label: 'Jueves',
+      subtitle: 'Artes marciales, ciclo y tonificación',
       items: [
-        ['10:00', 'Spinning'],
-        ['16:00', 'Muay Thai'],
-        ['17:45', 'Karate'],
-        ['19:00', 'Spinning'],
-        ['20:00', 'Spinning · Step / Tonificación'],
-        ['21:00', 'Step / Tonificación']
+        ['10:00', 'Spinning', 'Ciclo indoor'],
+        ['16:00', 'Muay Thai', 'Arte marcial y golpeo'],
+        ['17:45', 'Karate', 'Técnica y disciplina'],
+        ['19:00', 'Spinning', 'Ciclo indoor'],
+        ['20:00', 'Spinning · Step / Tonificación', 'Doble sesión simultánea'],
+        ['21:00', 'Step / Tonificación', 'Última sesión del día']
       ]
     },
-    {
-      key: 'viernes',
+    viernes: {
       label: 'Viernes',
+      subtitle: 'Cierre de semana · Mañana y tarde',
       items: [
-        ['08:00', 'GAP'],
-        ['10:00', 'Spinning'],
-        ['11:00', 'Zumba'],
-        ['16:00', 'Pilates'],
-        ['17:00', 'Pilates'],
-        ['18:00', 'Step / Tonificación'],
-        ['19:00', 'Step / Tonificación'],
-        ['20:00', 'Step / Tonificación'],
-        ['21:00', 'Step / Tonificación']
+        ['08:00', 'GAP', 'Tren inferior y core'],
+        ['10:00', 'Spinning', 'Ciclo indoor'],
+        ['11:00', 'Zumba', 'Ritmo y cardio'],
+        ['16:00', 'Pilates', 'Control y movilidad'],
+        ['17:00', 'Pilates', 'Control y movilidad'],
+        ['18:00', 'Step / Tonificación', 'Fuerza y resistencia'],
+        ['19:00', 'Step / Tonificación', 'Fuerza y resistencia'],
+        ['20:00', 'Step / Tonificación', 'Fuerza y resistencia'],
+        ['21:00', 'Step / Tonificación', 'Última sesión del día']
       ]
     }
-  ];
+  };
 
-  const weekGrid = document.getElementById('week-grid');
+  const showcaseContainer = document.getElementById('day-showcase-container');
   const dayPills = document.querySelectorAll('.day-pill');
-  let selectedDay = 'lunes';
 
-  function buildWeekGrid() {
-    weekGrid.innerHTML = scheduleData.map(day => `
-      <article class="day-col ${day.key === selectedDay ? 'is-highlighted' : ''}" data-day-col="${day.key}">
-        <div class="day-col-head">
-          <h3>${day.label}</h3>
-          <span>${day.items.length} sesiones</span>
+  function renderSelectedDay(dayKey) {
+    const data = scheduleData[dayKey] || scheduleData.lunes;
+    showcaseContainer.innerHTML = `
+      <div class="day-showcase">
+        <div class="day-showcase-banner">
+          <div class="day-showcase-title">
+            <small>${data.subtitle}</small>
+            <h3>${data.label}</h3>
+          </div>
+          <span class="day-showcase-badge">${data.items.length} sesiones programadas</span>
         </div>
-        <div class="day-sessions">
-          ${day.items.map(([hora, actividad]) => `
-            <div class="session-item">
-              <span class="hora">${hora}</span>
-              <span class="actividad">${actividad}</span>
+        <div class="day-showcase-grid">
+          ${data.items.map(([hora, actividad, detalle]) => `
+            <div class="slot-card">
+              <span class="slot-time">${hora}</span>
+              <div class="slot-info">
+                <span class="slot-name">${actividad}</span>
+                <span class="slot-tag">${detalle}</span>
+              </div>
             </div>
           `).join('')}
         </div>
-      </article>
-    `).join('');
+      </div>
+    `;
   }
 
   dayPills.forEach(pill => {
     pill.addEventListener('click', () => {
-      selectedDay = pill.dataset.day;
+      const selectedDay = pill.dataset.day;
       dayPills.forEach(p => p.classList.toggle('is-selected', p.dataset.day === selectedDay));
-      document.querySelectorAll('[data-day-col]').forEach(col => {
-        col.classList.toggle('is-highlighted', col.dataset.dayCol === selectedDay);
-      });
+      renderSelectedDay(selectedDay);
     });
   });
 
-  buildWeekGrid();
+  renderSelectedDay('lunes');
 
   // Ampliar a más galería en "Imágenes"
   const toggleGalleryBtn = document.getElementById('toggle-gallery-btn');

@@ -7,7 +7,7 @@
   <meta name="description" content="Quirinal 14 Sport en Calle del Quirinal 14, Avilés. Gimnasio de barrio moderno con acceso por reconocimiento facial de 06:00 a 01:00 h, monitores cualificados, deportes y clases dirigidas.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -178,7 +178,7 @@
     </div>
   </section>
 
-  <!-- DEPORTES Y CLASES: ESCAPARATE DINÁMICO + TARJETAS -->
+  <!-- DEPORTES Y CLASES: FICHA DETALLADA SUPERIOR + TARJETAS LIMPIAS INFERIORES -->
   <section id="deportes" class="section" data-ambient-x="78%" data-ambient-y="24%">
     <div class="wrap reveal">
       <div class="section-head">
@@ -186,7 +186,7 @@
           <span class="eyebrow"><i></i>Disciplinas</span>
           <h2>Deportes y clases</h2>
         </div>
-        <p class="section-sub">Selecciona una actividad para cambiar el escaparate destacado o explora todas las modalidades del club.</p>
+        <p class="section-sub">Selecciona una actividad para ver su explicación completa arriba o pulsa en cualquiera de las tarjetas inferiores.</p>
       </div>
 
       <div class="activity-tabs" role="tablist" aria-label="Seleccionar actividad">
@@ -201,70 +201,46 @@
       <div id="activity-spotlight-box" aria-live="polite"></div>
 
       <div class="sports-grid">
-        <article class="sport-card">
-          <figure class="sport-media" data-lb-src="img/GAP.PNG">
-            <img class="img-gap" src="img/GAP.PNG" alt="G.A.P. Glúteos, Abdominales y Piernas">
-          </figure>
-          <div class="sport-body">
-            <span class="sport-kicker">Tren inferior y core</span>
-            <h3>GAP</h3>
-            <p>Trabajo específico de glúteos, abdominales y piernas para fuerza y tonificación.</p>
-          </div>
+        <article class="sport-card is-highlighted" data-act="gap">
+          <span class="sport-kicker">Tren inferior y core</span>
+          <h3>GAP</h3>
+          <p>Trabajo focalizado en glúteos, abdominales y piernas con ejercicios controlados para ganar tono y fuerza.</p>
+          <span class="sport-foot">L · X · V · 08:00 h</span>
         </article>
 
-        <article class="sport-card">
-          <figure class="sport-media" data-lb-src="img/deporteKarate.jpg">
-            <img class="img-photo" src="img/deporteKarate.jpg" alt="Clase de Karate">
-          </figure>
-          <div class="sport-body">
-            <span class="sport-kicker">Arte marcial</span>
-            <h3>Karate</h3>
-            <p>Técnica, disciplina, coordinación y acondicionamiento físico en sesión grupal.</p>
-          </div>
+        <article class="sport-card" data-act="karate">
+          <span class="sport-kicker">Arte marcial</span>
+          <h3>Karate</h3>
+          <p>Técnica, equilibrio, coordinación, reflejos y acondicionamiento físico en sesión guiada.</p>
+          <span class="sport-foot">M · J · 17:45 h</span>
         </article>
 
-        <article class="sport-card">
-          <figure class="sport-media" data-lb-src="img/deporteMuayThai.jpg">
-            <img class="img-photo" src="img/deporteMuayThai.jpg" alt="Clase de Muay Thai">
-          </figure>
-          <div class="sport-body">
-            <span class="sport-kicker">Deporte de contacto</span>
-            <h3>Muay Thai</h3>
-            <p>Trabajo de golpeo, movilidad, resistencia y potencia en sala adaptada.</p>
-          </div>
+        <article class="sport-card" data-act="muaythai">
+          <span class="sport-kicker">Deporte de contacto</span>
+          <h3>Muay Thai</h3>
+          <p>Combinaciones, desplazamientos, agilidad y resistencia cardiovascular adaptada a cada nivel.</p>
+          <span class="sport-foot">M · J · 16:00 h</span>
         </article>
 
-        <article class="sport-card">
-          <figure class="sport-media" data-lb-src="img/deporteSpinning.jpg">
-            <img class="img-photo" src="img/deporteSpinning.jpg" alt="Sesiones de Ciclo Indoor y Spinning">
-          </figure>
-          <div class="sport-body">
-            <span class="sport-kicker">Cardio en grupo</span>
-            <h3>Spinning / Ciclo Indoor</h3>
-            <p>Pedaleo por intervalos, cambios de ritmo y resistencia aeróbica guiada.</p>
-          </div>
+        <article class="sport-card" data-act="spinning">
+          <span class="sport-kicker">Cardio en grupo</span>
+          <h3>Spinning / Ciclo Indoor</h3>
+          <p>Pedaleo por intervalos, cambios de ritmo y fondo aeróbico con energía de grupo.</p>
+          <span class="sport-foot">L a V · Mañanas y tardes</span>
         </article>
 
-        <article class="sport-card">
-          <figure class="sport-media" data-lb-src="img/deporteTonificacion.jpg">
-            <img class="img-photo" src="img/deporteTonificacion.jpg" alt="Clases de Step y Tonificación">
-          </figure>
-          <div class="sport-body">
-            <span class="sport-kicker">Fuerza funcional</span>
-            <h3>Step / Tonificación</h3>
-            <p>Coordinación, resistencia muscular y acondicionamiento general en grupo.</p>
-          </div>
+        <article class="sport-card" data-act="tonificacion">
+          <span class="sport-kicker">Fuerza funcional</span>
+          <h3>Step / Tonificación</h3>
+          <p>Coordinación, resistencia muscular y trabajo de cuerpo completo con ritmo constante.</p>
+          <span class="sport-foot">L a V · Franja de tarde</span>
         </article>
 
-        <article class="sport-card">
-          <figure class="sport-media" data-lb-src="img/deportePilatesZumba.jpg">
-            <img class="img-photo" src="img/deportePilatesZumba.jpg" alt="Clases de Pilates y Zumba">
-          </figure>
-          <div class="sport-body">
-            <span class="sport-kicker">Movilidad y ritmo</span>
-            <h3>Pilates y Zumba</h3>
-            <p>Control corporal y estiramientos junto a sesiones dinámicas de baile y movimiento.</p>
-          </div>
+        <article class="sport-card" data-act="pilateszumba">
+          <span class="sport-kicker">Movilidad y ritmo</span>
+          <h3>Pilates y Zumba</h3>
+          <p>Control postural, estabilidad del core y movilidad junto a sesiones dinámicas de baile.</p>
+          <span class="sport-foot">L · X · V · 11:00 h y tardes</span>
         </article>
       </div>
     </div>
@@ -390,16 +366,52 @@
 
 <footer class="footer">
   <div class="wrap footer-inner">
-    <span>Quirinal 14 Sport · Calle del Quirinal 14, Avilés · 645 057 987</span>
-    <button id="privacy-btn" class="privacy-link" type="button">Política de privacidad</button>
+    <span>© 2026 Quirinal 14 Sport · Calle del Quirinal 14, Avilés · 645 057 987</span>
+    <div class="footer-legal-links">
+      <button type="button" class="legal-link" data-open-legal="aviso">Aviso legal</button>
+      <span>|</span>
+      <button type="button" class="legal-link" data-open-legal="privacidad">Política de privacidad</button>
+    </div>
   </div>
 </footer>
 
-<dialog id="privacy-dialog" class="info-dialog" aria-label="Política de privacidad">
-  <h3>Privacidad</h3>
-  <p>Quirinal 14 Sport (Calle del Quirinal 14, 33401 Avilés) trata los datos de consulta y acceso conforme a la normativa vigente de protección de datos.</p>
-  <p>Para cualquier consulta sobre socios, horarios o privacidad puedes llamar al <strong>645 057 987</strong>.</p>
-  <button id="privacy-close" class="info-close" type="button">Cerrar</button>
+<!-- BANNER DE COOKIES INFERIOR -->
+<div id="cookie-banner" class="cookie-banner" role="region" aria-label="Aviso de cookies" hidden>
+  <div class="wrap cookie-inner">
+    <p class="cookie-texto">
+      Las cookies y el almacenamiento local nos permiten ofrecer una mejor experiencia de navegación y recordar tus preferencias. Si continúas usando el sitio o pulsas aceptar, consideramos que aceptas su uso. Puedes consultar más detalles en nuestra
+      <button type="button" class="cookie-link" data-open-legal="privacidad">política de privacidad</button>.
+    </p>
+    <div class="cookie-acciones">
+      <button id="cookie-accept" type="button" class="btn-primary">Aceptar</button>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL DE AVISO LEGAL Y PRIVACIDAD -->
+<dialog id="legal-modal" class="legal-modal" aria-labelledby="legal-modal-title">
+  <div class="legal-modal-box">
+    <div class="legal-modal-head">
+      <h2 id="legal-modal-title">Aviso legal y privacidad</h2>
+      <button id="legal-close" type="button" class="legal-close" aria-label="Cerrar ventana legal">×</button>
+    </div>
+    <div class="legal-modal-tabs" role="tablist">
+      <button type="button" class="legal-tab active" data-tab="aviso">Aviso legal</button>
+      <button type="button" class="legal-tab" data-tab="privacidad">Política de privacidad</button>
+    </div>
+    <div id="legal-content-aviso" class="legal-panel active">
+      <p><strong>Titular del desarrollo y gestión web:</strong> digitalizacioneswebPD.</p>
+      <p><strong>Finalidad del sitio:</strong> Sitio web informativo sobre las instalaciones, horarios, actividades y ubicación de <strong>Quirinal 14 Sport</strong> en Calle del Quirinal 14, 33401, Avilés (Asturias).</p>
+      <p><strong>Propiedad intelectual:</strong> El diseño, estructura y código pertenecen a <strong>digitalizacioneswebPD</strong>. El nombre comercial, logotipo, fotografías y datos del centro corresponden a <strong>Quirinal 14 Sport</strong> o a sus respectivos titulares. Queda prohibida su reproducción no autorizada.</p>
+      <p class="legal-micro">Responsable web: digitalizacioneswebPD · Contacto: <a href="mailto:digitalizacioneswebpd@gmail.com">digitalizacioneswebpd@gmail.com</a></p>
+    </div>
+    <div id="legal-content-privacidad" class="legal-panel">
+      <p><strong>Normativa aplicable:</strong> Conforme al Reglamento (UE) 2016/679 (RGPD) y la Ley Orgánica 3/2018 (LOPDGDD), te informamos sobre el tratamiento de datos en este sitio web.</p>
+      <p><strong>Datos y finalidad:</strong> Esta página no utiliza formularios de captura de datos ni crea perfiles comerciales. Si contactas por teléfono, WhatsApp o redes sociales, los datos se tratarán únicamente para atender tu consulta.</p>
+      <p><strong>Cookies y almacenamiento local:</strong> Se emplea almacenamiento local básico del navegador para recordar preferencias (como el tema claro/oscuro o la aceptación del aviso de cookies) y enlaces a servicios externos (Google Maps, Instagram, Facebook).</p>
+      <p class="legal-micro">Derechos RGPD / LOPDGDD (acceso, rectificación, supresión, limitación u oposición): <a href="mailto:digitalizacioneswebpd@gmail.com">digitalizacioneswebpd@gmail.com</a></p>
+    </div>
+  </div>
 </dialog>
 
 <dialog id="lightbox" class="lightbox" aria-label="Visor de imagen">
@@ -489,74 +501,94 @@
 
   sections.forEach(sec => sectionObserver.observe(sec));
 
-  // Escaparate interactivo de deportes y clases
+  // Ficha detallada superior de deportes y clases + sincronización con tarjetas inferiores
   const activitiesInfo = {
     gap: {
       kicker: 'Tren inferior y core',
       title: 'G.A.P. · Glúteos, Abdominales y Piernas',
       desc: 'Sesiones centradas en fortalecer y tonificar glúteos, abdomen y piernas con ejercicios controlados y progresivos para todos los niveles.',
-      img: 'img/GAP.PNG',
-      alt: 'G.A.P. Glúteos, Abdominales y Piernas',
-      fitClass: 'is-fit-contain',
+      scheduleLabel: 'Lunes · Miércoles · Viernes · 08:00 h',
+      bullets: [
+        'Trabajo específico de tren inferior y faja abdominal',
+        'Ritmo guiado adaptable a distintos niveles',
+        'Ideal para ganar firmeza y resistencia muscular'
+      ],
       chips: ['Lunes · Miércoles · Viernes', '08:00 h', 'Fuerza y tonificación']
     },
     karate: {
       kicker: 'Arte marcial',
       title: 'Karate',
       desc: 'Entrenamiento de técnica, equilibrio, reflejos, disciplina y condición física en un ambiente cercano y guiado.',
-      img: 'img/deporteKarate.jpg',
-      alt: 'Clase de Karate',
-      fitClass: 'is-fit-cover',
+      scheduleLabel: 'Martes y Jueves · 17:45 h',
+      bullets: [
+        'Técnica de bloqueos, golpes y desplazamientos',
+        'Coordinación, concentración y control corporal',
+        'Acondicionamiento físico integral'
+      ],
       chips: ['Martes y Jueves', '17:45 h', 'Técnica y disciplina']
     },
     muaythai: {
       kicker: 'Deporte de contacto',
       title: 'Muay Thai',
       desc: 'Trabajo de combinaciones, desplazamientos, resistencia cardiovascular y potencia adaptada al nivel de cada asistente.',
-      img: 'img/deporteMuayThai.jpg',
-      alt: 'Clase de Muay Thai',
-      fitClass: 'is-fit-cover',
+      scheduleLabel: 'Martes y Jueves · 16:00 h',
+      bullets: [
+        'Combinaciones técnicas y trabajo de saco/paos',
+        'Alta exigencia cardiovascular y agilidad',
+        'Adaptado a principiantes y practicantes'
+      ],
       chips: ['Martes y Jueves', '16:00 h', 'Cardio y golpeo']
     },
     spinning: {
       kicker: 'Cardio en grupo',
       title: 'Spinning / Ciclo Indoor',
       desc: 'Sesiones en bicicleta estática con cambios de ritmo, resistencia y música para entrenar fondo físico con energía.',
-      img: 'img/deporteSpinning.jpg',
-      alt: 'Spinning y Ciclo Indoor',
-      fitClass: 'is-fit-cover',
+      scheduleLabel: 'Lunes a Viernes · Mañana y tarde',
+      bullets: [
+        'Intervalos, subidas y sprints controlados',
+        'Mejora rápida de resistencia aeróbica',
+        'Ambiente motivador en grupo'
+      ],
       chips: ['Lunes a Viernes', 'Mañana y tarde', 'Resistencia aeróbica']
     },
     tonificacion: {
       kicker: 'Fuerza funcional',
       title: 'Step / Tonificación',
       desc: 'Clases dinámicas para activar toda la musculatura, mejorar la coordinación y mantener un ritmo constante de trabajo.',
-      img: 'img/deporteTonificacion.jpg',
-      alt: 'Step y Tonificación',
-      fitClass: 'is-fit-cover',
+      scheduleLabel: 'Lunes a Viernes · Franja de tarde',
+      bullets: [
+        'Activación muscular global y coordinación',
+        'Sesiones variadas con material y step',
+        'Ideal para mantener constancia semanal'
+      ],
       chips: ['Lunes a Viernes', 'Franja de tarde', 'Cuerpo completo']
     },
     pilateszumba: {
       kicker: 'Movilidad y ritmo',
       title: 'Pilates y Zumba',
       desc: 'Combina el control postural, la movilidad y el core de Pilates con la energía y el movimiento de Zumba.',
-      img: 'img/deportePilatesZumba.jpg',
-      alt: 'Pilates y Zumba',
-      fitClass: 'is-fit-cover',
+      scheduleLabel: 'Lunes · Miércoles · Viernes · 11:00 h y tardes',
+      bullets: [
+        'Pilates: postura, respiración, core y flexibilidad',
+        'Zumba: ritmo, baile y cardio sin complicación',
+        'Equilibrio entre control y movimiento activo'
+      ],
       chips: ['Lunes · Miércoles · Viernes', '11:00 h y tardes', 'Movilidad y ritmo']
     }
   };
 
   const spotlightBox = document.getElementById('activity-spotlight-box');
   const activityTabs = document.querySelectorAll('.activity-tab');
+  const sportCards = document.querySelectorAll('.sport-card');
 
-  function renderActivitySpotlight(key) {
+  function selectActivity(key, shouldScrollSpotlight = false) {
     const item = activitiesInfo[key] || activitiesInfo.gap;
+
+    activityTabs.forEach(t => t.classList.toggle('is-active', t.dataset.act === key));
+    sportCards.forEach(c => c.classList.toggle('is-highlighted', c.dataset.act === key));
+
     spotlightBox.innerHTML = `
       <div class="activity-spotlight">
-        <figure class="spotlight-media" data-lb-src="${item.img}">
-          <img class="${item.fitClass}" src="${item.img}" alt="${item.alt}">
-        </figure>
         <div class="spotlight-content">
           <span class="sport-kicker">${item.kicker}</span>
           <h3>${item.title}</h3>
@@ -565,25 +597,30 @@
             ${item.chips.map(ch => `<span class="spotlight-chip">${ch}</span>`).join('')}
           </div>
         </div>
+        <div class="spotlight-side">
+          <small>Enfoque de la sesión</small>
+          <strong>${item.scheduleLabel}</strong>
+          <ul>
+            ${item.bullets.map(b => `<li>${b}</li>`).join('')}
+          </ul>
+        </div>
       </div>
     `;
-    const spImg = spotlightBox.querySelector('.spotlight-media img');
-    if (spImg) {
-      spImg.addEventListener('error', () => {
-        spImg.style.display = 'none';
-      });
+
+    if (shouldScrollSpotlight) {
+      spotlightBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
   }
 
   activityTabs.forEach(tab => {
-    tab.addEventListener('click', () => {
-      const act = tab.dataset.act;
-      activityTabs.forEach(t => t.classList.toggle('is-active', t.dataset.act === act));
-      renderActivitySpotlight(act);
-    });
+    tab.addEventListener('click', () => selectActivity(tab.dataset.act, false));
   });
 
-  renderActivitySpotlight('gap');
+  sportCards.forEach(card => {
+    card.addEventListener('click', () => selectActivity(card.dataset.act, true));
+  });
+
+  selectActivity('gap', false);
 
   // Horario protagonista por día seleccionado
   const scheduleData = {
@@ -707,12 +744,44 @@
     toggleGalleryBtn.textContent = expanded ? 'Mostrar menos imágenes' : 'Ver más imágenes';
   });
 
-  // Modal de privacidad
-  const privacyDialog = document.getElementById('privacy-dialog');
-  document.getElementById('privacy-btn').addEventListener('click', () => privacyDialog.showModal());
-  document.getElementById('privacy-close').addEventListener('click', () => privacyDialog.close());
-  privacyDialog.addEventListener('click', (e) => {
-    if (e.target === privacyDialog) privacyDialog.close();
+  // Banner de cookies y modal de Aviso legal / Privacidad
+  const cookieBanner = document.getElementById('cookie-banner');
+  const cookieAccept = document.getElementById('cookie-accept');
+  const legalModal = document.getElementById('legal-modal');
+  const legalClose = document.getElementById('legal-close');
+  const legalTabs = Array.from(document.querySelectorAll('.legal-tab'));
+  const panelAviso = document.getElementById('legal-content-aviso');
+  const panelPrivacidad = document.getElementById('legal-content-privacidad');
+
+  if (!localStorage.getItem('q14-cookies-accepted')) {
+    cookieBanner.hidden = false;
+  }
+
+  cookieAccept.addEventListener('click', () => {
+    localStorage.setItem('q14-cookies-accepted', '1');
+    cookieBanner.hidden = true;
+  });
+
+  function setLegalTab(tabName) {
+    legalTabs.forEach(t => t.classList.toggle('active', t.dataset.tab === tabName));
+    panelAviso.classList.toggle('active', tabName === 'aviso');
+    panelPrivacidad.classList.toggle('active', tabName === 'privacidad');
+  }
+
+  document.querySelectorAll('[data-open-legal]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      setLegalTab(btn.dataset.openLegal || 'aviso');
+      if (!legalModal.open) legalModal.showModal();
+    });
+  });
+
+  legalTabs.forEach(tab => {
+    tab.addEventListener('click', () => setLegalTab(tab.dataset.tab));
+  });
+
+  legalClose.addEventListener('click', () => legalModal.close());
+  legalModal.addEventListener('click', (e) => {
+    if (e.target === legalModal) legalModal.close();
   });
 
   // Ocultar <img> rotas hasta que subáis los archivos a /img manteniendo el hueco visual limpio
